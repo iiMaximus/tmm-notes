@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polito TMM Exam Sprint: Part 2</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="styles.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Sidebar and custom styles moved to styles.css */
+        .sidebar {
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+
+        .content {
+            margin-left: 16rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Sidebar Navigation -->
+    <div class="sidebar w-64 bg-white shadow-lg z-10 hidden md:block">
+        <div class="p-6 bg-red-600 text-white">
+            <h1 class="text-xl font-bold">TMM Part 2</h1>
+            <p class="text-sm opacity-75">Transformations</p>
+        </div>
+        <nav class="mt-4">
+            <a href="index.html"
+                class="block py-2.5 px-4 hover:bg-red-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-home w-6"></i> Home</a>
+            <a href="#l7"
+                class="block py-2.5 px-4 hover:bg-red-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-chart-area w-6"></i> L7: Phase Diagrams</a>
+            <a href="#l8"
+                class="block py-2.5 px-4 hover:bg-red-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-burn w-6"></i> L8: Fe-C Diagram</a>
+            <a href="#l9"
+                class="block py-2.5 px-4 hover:bg-red-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-clock w-6"></i> L9: TTT & CCT</a>
+            <a href="#l10"
+                class="block py-2.5 px-4 hover:bg-red-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-fire-alt w-6"></i> L10: Heat Treatments</a>
+        </nav>
+    </div>
+
+    <!-- Mobile Header -->
+    <div class="md:hidden bg-red-600 text-white p-4 sticky top-0 z-20">
+        <h1 class="text-lg font-bold">TMM Part 2: Transformations</h1>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content md:p-10 p-4">
+
+        <div class="max-w-4xl mx-auto bg-white p-8 rounded-xl shadow-sm">
+
+            <div class="mb-10 border-b pb-6">
+                <h1 class="text-4xl font-extrabold text-gray-900 mb-2">Phase Transformations</h1>
+                <p class="text-xl text-gray-500">Lectures 7-10: The "Holy Grail" of Metallurgy</p>
+            </div>
+
+            <!-- LECTURE 7 -->
+            <section id="l7" class="mb-16">
+                <div class="flex items-center gap-3 text-red-600 mb-4">
+                    <i class="fas fa-chart-area text-2xl"></i>
+                    <h2 class="m-0 border-0">Lecture 7: Phase Diagrams Basics</h2>
+                </div>
+
+                <div class="caveman-note">
+                    <strong>Caveman Explanation:</strong> <br>
+                    Map of metal. You tell map "Temperature" and "Composition" (how much sugar in tea).<br>
+                    Map tells you: "Is it liquid? Is it solid? Is it Mushy?"
+                </div>
+
+                <h3>1. The Lever Rule (The Only Math You Need Here)</h3>
+                <p>Used to calculate <strong>How much</strong> of each phase exists.</p>
+                <div class="math-block">
+                    Percentage of Solid = (C_liquid - C_average) / (C_liquid - C_solid)<br>
+                    Percentage of Liquid = (C_average - C_solid) / (C_liquid - C_solid)
+                </div>
+                <p>Think of it as a seesaw. If the fulcrum (average composition) is closer to the Solid side, you have
+                    more Solid.</p>
+
+                <h3>2. Eutectic Point ("The Magic Spot")</h3>
+                <p>The specific composition where the alloy melts at the <strong>lowest possible temperature</strong>.
+                    It goes directly from Liquid &rarr; Solid (Two phases at once).</p>
+                <ul class="list-disc ml-5">
+                    <li>Reaction: <code>L &rarr; &alpha; + &beta;</code></li>
+                    <li>Structure: Looks like zebra stripes (Lamellar) because the two solids hate each other and
+                        separate as they freeze.</li>
+                </ul>
+            </section>
+
+            <!-- LECTURE 8 -->
+            <section id="l8" class="mb-16">
+                <div class="flex items-center gap-3 text-red-600 mb-4">
+                    <i class="fas fa-burn text-2xl"></i>
+                    <h2 class="m-0 border-0">Lecture 8: The Iron-Carbon (Fe-C) Diagram</h2>
+                </div>
+
+                <div class="exam-tip">
+                    <strong><i class="fas fa-exclamation-triangle"></i> DANGER ZONE:</strong><br>
+                    You CANNOT get a 30 if you don't memorize these numbers. Tattoo them on your brain.
+                    <ul class="mt-2">
+                        <li><strong>727°C:</strong> The Eutectoid Temperature.</li>
+                        <li><strong>0.76% C:</strong> The Eutectoid Composition.</li>
+                        <li><strong>2.14% C:</strong> Max solubility of C in Austenite (Limit of Steel).</li>
+                        <li><strong>1147°C:</strong> Eutectic Temperature.</li>
+                    </ul>
+                </div>
+
+                <h3>1. The Cast of Characters (Phases)</h3>
+                <ul class="space-y-2">
+                    <li><strong>Ferrite (&alpha;):</strong> Pure Iron. Soft. Ductile. BCC. Boring.</li>
+                    <li><strong>Austenite (&gamma;):</strong> Hot Iron. FCC. Can hold lots of Carbon. The "Mother"
+                        phase.</li>
+                    <li><strong>Cementite (Fe<sub>3</sub>C):</strong> Iron Carbide. Extremely Hard. Brittle. The
+                        "Reinforcement".</li>
+                </ul>
+
+                <h3>2. The Microstructures</h3>
+                <p>When you cool Austenite, it transforms based on carbon content:</p>
+
+                <div class="grid md:grid-cols-3 gap-4 mt-4">
+                    <div class="bg-gray-50 p-4 border l-4 border-gray-400 rounded">
+                        <h4 class="font-bold">Eutectoid (0.76% C)</h4>
+                        <p class="text-sm"><strong>Pearlite:</strong> Perfect layers of Ferrite + Cementite. Strong and
+                            tough.</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 border l-4 border-gray-400 rounded">
+                        <h4 class="font-bold">Hypoeutectoid (< 0.76% C)</h4>
+                                <p class="text-sm"><strong>Ferrite + Pearlite:</strong> You get blobs of pure Ferrite
+                                    (white) before the Pearlite forms. Soft.</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 border l-4 border-gray-400 rounded">
+                        <h4 class="font-bold">Hypereutectoid (> 0.76% C)</h4>
+                        <p class="text-sm"><strong>Cementite + Pearlite:</strong> You get a network of brittle Cementite
+                            boundaries. Hard but breaks easily.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LECTURE 9 -->
+            <section id="l9" class="mb-16">
+                <div class="flex items-center gap-3 text-red-600 mb-4">
+                    <i class="fas fa-clock text-2xl"></i>
+                    <h2 class="m-0 border-0">Lecture 9: TTT & CCT Diagrams</h2>
+                </div>
+
+                <div class="caveman-note">
+                    <strong>Caveman Explanation:</strong> <br>
+                    Fe-C diagram assumes infinite time. But we don't have infinite time. <br>
+                    <strong>TTT (Time Temperature Transformation):</strong> What happens if I cool FAST?
+                </div>
+
+                <h3>1. The "Nose" of the Curve</h3>
+                <p>The C-shape on the diagram. It's a race.</p>
+                <ul>
+                    <li><strong>Slow Cool (Miss the nose):</strong> You get Pearlite (Layers).</li>
+                    <li><strong>Medium Cool (Hit the bottom of nose):</strong> You get Bainite (Needles/Feathers).</li>
+                    <li><strong>Fast Cool (Miss everything):</strong> You get Martensite.</li>
+                </ul>
+
+                <h3>2. Martensite (The "Angry" Phase)</h3>
+                <p>If you quench (cool instantly), Carbon gets TRAPPED. It can't diffuse out.</p>
+                <ul>
+                    <li><strong>Structure:</strong> BCT (Body Centered Tetragonal). Stretched BCC.</li>
+                    <li><strong>Properties:</strong> Hardest phase. Most brittle. Full of internal stress.</li>
+                    <li><strong>Note:</strong> It does NOT appear on the equilibrium diagram because it is a
+                        non-equilibrium phase.</li>
+                </ul>
+            </section>
+
+            <!-- LECTURE 10 -->
+            <section id="l10" class="mb-16">
+                <div class="flex items-center gap-3 text-red-600 mb-4">
+                    <i class="fas fa-fire-alt text-2xl"></i>
+                    <h2 class="m-0 border-0">Lecture 10: Heat Treatments</h2>
+                </div>
+
+                <p>How we cook the metal to get the properties we want.</p>
+
+                <table class="min-w-full bg-white border border-gray-300 mb-4 text-sm">
+                    <thead>
+                        <tr class="bg-gray-100">
+                            <th class="py-2 px-4 border">Treatment</th>
+                            <th class="py-2 px-4 border">Process</th>
+                            <th class="py-2 px-4 border">Result</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold border px-4 py-2">Full Annealing</td>
+                            <td class="border px-4 py-2">Heat to Austenite, turn off furnace, cool inside.</td>
+                            <td class="border px-4 py-2">Coarse Pearlite. Softest. Most ductile.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold border px-4 py-2">Normalizing</td>
+                            <td class="border px-4 py-2">Heat to Austenite, cool in Air.</td>
+                            <td class="border px-4 py-2">Fine Pearlite. Stronger than annealed. Uniform grains.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold border px-4 py-2">Quenching</td>
+                            <td class="border px-4 py-2">Heat to Austenite, drop in Water/Oil.</td>
+                            <td class="border px-4 py-2">Martensite. Super hard. Uselessly brittle.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold border px-4 py-2">Tempering</td>
+                            <td class="border px-4 py-2">Quench first, then reheat slightly (e.g. 400°C).</td>
+                            <td class="border px-4 py-2">Tempered Martensite. The "Golden" zone. Strong AND Tough.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="exam-tip">
+                    <strong><i class="fas fa-star"></i> Pro Tip:</strong><br>
+                    Never use "As-Quenched" Martensite. It will shatter like glass. You MUST Temper it to make it
+                    useful.
+                </div>
+            </section>
+
+            <div class="mt-12 p-6 bg-red-50 rounded-lg text-center border border-red-200">
+                <h3 class="text-red-800">End of Part 2</h3>
+                <p>You now have the tools to answer the "Crazy" questions about microstructures and heat treatments.</p>
+                <div class="mt-6 flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="part1tmm.html"
+                        class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 hover-card">
+                        <i class="fas fa-arrow-left mr-2"></i> Prev: Part 1
+                    </a>
+                    <a href="part3tmm.html"
+                        class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-emerald-600 hover:bg-emerald-700 hover-card">
+                        Next: Part 3 (Materials) <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>

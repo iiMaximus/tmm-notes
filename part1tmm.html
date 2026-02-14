@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polito TMM Exam Sprint: Lectures 1-6</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="styles.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Sidebar and custom styles moved to styles.css */
+        .sidebar {
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+
+        .content {
+            margin-left: 16rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Sidebar Navigation -->
+    <div class="sidebar w-64 bg-white shadow-lg z-10 hidden md:block">
+        <div class="p-6 bg-indigo-600 text-white">
+            <h1 class="text-xl font-bold">TMM Sprint</h1>
+            <p class="text-sm opacity-75">Target: 30L</p>
+        </div>
+        <nav class="mt-4">
+            <a href="index.html"
+                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-home w-6"></i> Home</a>
+            <a href="#l1"
+                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-recycle w-6"></i> L1: Life Cycle & Intro</a>
+            <a href="#l2"
+                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-atom w-6"></i> L2: Properties & Bonding</a>
+            <a href="#l3"
+                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-cubes w-6"></i> L3: Crystal Structures</a>
+            <a href="#l4"
+                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-random w-6"></i> L4: Diffusion</a>
+            <a href="#l5"
+                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-exclamation-triangle w-6"></i> L5: Defects (0D-3D)</a>
+            <a href="#l6"
+                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-dumbbell w-6"></i> L6: Strengthening</a>
+        </nav>
+    </div>
+
+    <!-- Mobile Header -->
+    <div class="md:hidden bg-indigo-600 text-white p-4 sticky top-0 z-20">
+        <h1 class="text-lg font-bold">TMM Exam Notes</h1>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content md:p-10 p-4">
+
+        <div class="max-w-4xl mx-auto bg-white p-8 rounded-xl shadow-sm">
+
+            <div class="mb-10 border-b pb-6">
+                <h1 class="text-4xl font-extrabold text-gray-900 mb-2">Fundamental Metallurgy</h1>
+                <p class="text-xl text-gray-500">Lectures 1 through 6: The Physics of Metals</p>
+            </div>
+
+            <!-- LECTURE 1 -->
+            <section id="l1" class="mb-16">
+                <div class="flex items-center gap-3 text-indigo-600 mb-4">
+                    <i class="fas fa-recycle text-2xl"></i>
+                    <h2 class="m-0 border-0">Lecture 1: Intro & Life Cycle</h2>
+                </div>
+
+                <h3>1. Life Cycle Assessment (LCA)</h3>
+                <p>The "Cradle to Grave" analysis of a material. The professor loves comparing <strong>Extraction (from
+                        minerals)</strong> vs <strong>Recycling (from scraps)</strong>.</p>
+
+                <div class="exam-tip">
+                    <strong><i class="fas fa-star"></i> Exam Statistic to Memorize:</strong><br>
+                    Recycling saves massive energy.
+                    <ul>
+                        <li><strong>Iron:</strong> 3.7 kJ/mol (Mineral) vs 1.4 kJ/mol (Scrap).</li>
+                        <li><strong>Aluminum:</strong> 44.2 kJ/mol (Mineral) vs 1.7 kJ/mol (Scrap). <em>(Huge
+                                difference!)</em></li>
+                        <li><strong>Titanium:</strong> Most expensive/energy intensive because it reacts with Oxygen and
+                            has high melting point.</li>
+                    </ul>
+                </div>
+
+                <h3>2. Property vs. Performance</h3>
+                <p><strong>Property:</strong> Intrinsic value measured on a standard specimen (e.g., Young's Modulus
+                    E).<br>
+                    <strong>Performance:</strong> How a real component behaves. Depends on Property + Geometry + Design.
+                </p>
+
+                <table class="min-w-full bg-white border border-gray-300 mb-4">
+                    <thead>
+                        <tr class="bg-gray-100">
+                            <th class="py-2 px-4 border">Requirement</th>
+                            <th class="py-2 px-4 border">Property needed</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="py-2 px-4 border">Stiffness (No Bending)</td>
+                            <td class="py-2 px-4 border">High Elastic Modulus (E)</td>
+                        </tr>
+                        <tr>
+                            <td class="py-2 px-4 border">Strength (No Plastic Deformation)</td>
+                            <td class="py-2 px-4 border">High Yield Stress (&sigma;<sub>y</sub>)</td>
+                        </tr>
+                        <tr>
+                            <td class="py-2 px-4 border">Toughness (No Cracking)</td>
+                            <td class="py-2 px-4 border">High Fracture Toughness (K<sub>IC</sub>)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- LECTURE 2 -->
+            <section id="l2" class="mb-16">
+                <div class="flex items-center gap-3 text-indigo-600 mb-4">
+                    <i class="fas fa-atom text-2xl"></i>
+                    <h2 class="m-0 border-0">Lecture 2: Properties & Bonding</h2>
+                </div>
+
+                <h3>The Condon-Morse Curve</h3>
+                <p>Everything depends on the <strong>Energy (U) vs Distance (r)</strong> curve between atoms.</p>
+                <ul>
+                    <li><strong>Equilibrium Distance (r<sub>0</sub>):</strong> Where attraction and repulsion forces
+                        balance.</li>
+                    <li><strong>Bonding Energy (U<sub>0</sub>):</strong> Depth of the "well". Deeper well = Higher
+                        Melting Point (T<sub>m</sub>).</li>
+                    <li><strong>Elastic Modulus (E):</strong> The curvature (stiffness) of the well.</li>
+                </ul>
+
+                <div class="math-block">
+                    E = (d²U / dr²) at r<sub>0</sub>
+                </div>
+                <p><strong>Steep/Narrow Curve:</strong> High E, High T<sub>m</sub>, Low Thermal Expansion (e.g.,
+                    Tungsten).<br>
+                    <strong>Wide/Shallow Curve:</strong> Low E, Low T<sub>m</sub>, High Thermal Expansion (e.g.,
+                    Aluminum).
+                </p>
+            </section>
+
+            <!-- LECTURE 3 -->
+            <section id="l3" class="mb-16">
+                <div class="flex items-center gap-3 text-indigo-600 mb-4">
+                    <i class="fas fa-cubes text-2xl"></i>
+                    <h2 class="m-0 border-0">Lecture 3: Crystal Structures</h2>
+                </div>
+
+                <h3>The Iron Allotropy (Crucial for Steel)</h3>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <h4 class="font-bold text-blue-800">BCC (Ferrite / &alpha;-Fe)</h4>
+                        <ul class="text-sm">
+                            <li><strong>Packing Factor:</strong> 0.68 (Looser)</li>
+                            <li><strong>Structure:</strong> Cube with atom in center.</li>
+                            <li><strong>Interstitials:</strong> MANY sites, but SMALL size.</li>
+                            <li><strong>Carbon Solubility:</strong> Max <strong>0.02%</strong> (Atoms don't fit).</li>
+                            <li><strong>Diffusion:</strong> Faster (more holes to jump to).</li>
+                        </ul>
+                    </div>
+                    <div class="bg-red-50 p-4 rounded-lg">
+                        <h4 class="font-bold text-red-800">FCC (Austenite / &gamma;-Fe)</h4>
+                        <ul class="text-sm">
+                            <li><strong>Packing Factor:</strong> 0.74 (Tightest)</li>
+                            <li><strong>Structure:</strong> Cube with atoms on faces.</li>
+                            <li><strong>Interstitials:</strong> FEWER sites, but LARGER size.</li>
+                            <li><strong>Carbon Solubility:</strong> Max <strong>2.14%</strong> (Big holes for C).</li>
+                            <li><strong>Importance:</strong> This is why we heat steel to harden it.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="exam-tip mt-4">
+                    <strong><i class="fas fa-exclamation-circle"></i> Why is Titanium strong?</strong><br>
+                    Ti is HCP (Hexagonal). HCP has fewer slip systems than FCC/BCC, making dislocation motion harder. Mg
+                    is also HCP but has a non-ideal c/a ratio, making it brittle.
+                </div>
+            </section>
+
+            <!-- LECTURE 4 -->
+            <section id="l4" class="mb-16">
+                <div class="flex items-center gap-3 text-indigo-600 mb-4">
+                    <i class="fas fa-random text-2xl"></i>
+                    <h2 class="m-0 border-0">Lecture 4: Diffusion</h2>
+                </div>
+
+                <p>Diffusion is a <strong>Thermally Activated Process (TAP)</strong>. Atoms need 1) A vacancy and 2)
+                    Activation Energy to jump.</p>
+
+                <h3>1. The Math (Arrhenius)</h3>
+                <div class="math-block">
+                    D = D₀ * exp(-Q / RT)
+                </div>
+                <p>Diffusion increases exponentially with Temperature. High Q (Activation energy) means slow diffusion.
+                </p>
+
+                <h3>2. Types of Diffusion</h3>
+                <ul>
+                    <li><strong>Vacancy Diffusion:</strong> Atom swaps with empty spot. Slow.</li>
+                    <li><strong>Interstitial Diffusion:</strong> Small atoms (C, N) jump between big atoms.
+                        <strong>Fast</strong> (because holes are always available).</li>
+                </ul>
+
+                <h3>3. Paths of Least Resistance</h3>
+                <div class="caveman-note">
+                    <strong>Caveman Explanation:</strong> <br>
+                    Running in open field (Surface) = Fast.<br>
+                    Running in alleyway (Grain Boundary) = Medium.<br>
+                    Running through crowded room (Volume/Bulk) = Slow.
+                </div>
+                <p><strong>Order of Speed:</strong> Surface > Grain Boundary > Volume (Bulk).</p>
+
+                <h3>4. Application: Carburizing (Case Hardening)</h3>
+                <p>Using Fick's 2nd Law (Non-steady state) to diffuse Carbon into the surface of a gear. Makes the
+                    surface hard (wear resistant) but keeps the inside tough.</p>
+                <div class="math-block">
+                    (C(x,t) - C₀) / (Cs - C₀) = 1 - erf(x / 2√(Dt))
+                </div>
+            </section>
+
+            <!-- LECTURE 5 -->
+            <section id="l5" class="mb-16">
+                <div class="flex items-center gap-3 text-indigo-600 mb-4">
+                    <i class="fas fa-exclamation-triangle text-2xl"></i>
+                    <h2 class="m-0 border-0">Lecture 5: Defects</h2>
+                </div>
+                <p>Defects are not "bad"—they are why metals are useful. We categorize them by dimensions.</p>
+
+                <h3>0D: Point Defects</h3>
+                <ul>
+                    <li><strong>Vacancy:</strong> Missing atom.</li>
+                    <li><strong>Interstitial:</strong> Extra atom jammed in.</li>
+                    <li><strong>Substitutional:</strong> Foreign atom replacing host.</li>
+                </ul>
+
+                <h3>1D: Linear Defects (Dislocations)</h3>
+                <p>The carriers of plastic deformation. If they move, metal bends. If they stick, metal breaks.</p>
+                <ul>
+                    <li><strong>Edge Dislocation:</strong> Burgers vector <strong>Perpendicular</strong> (&perp;) to
+                        line.</li>
+                    <li><strong>Screw Dislocation:</strong> Burgers vector <strong>Parallel</strong> (||) to line.</li>
+                </ul>
+
+                <h3>2D: Interfacial Defects</h3>
+                <ul>
+                    <li><strong>Grain Boundaries (GB):</strong> Interfaces between crystals. High energy regions.</li>
+                    <li><strong>Low Angle GB:</strong> An array of dislocations. Low energy.</li>
+                    <li><strong>Twin Boundary:</strong> Mirror image reflection. Common in FCC (Annealing twins) and HCP
+                        (Deformation twins). <strong>BCC DOES NOT TWIN.</strong></li>
+                    <li><strong>Stacking Fault:</strong> Error in sequence (e.g., ABC<strong>AB</strong>ABC). Bounded by
+                        partial dislocations.</li>
+                </ul>
+            </section>
+
+            <!-- LECTURE 6 -->
+            <section id="l6" class="mb-16">
+                <div class="flex items-center gap-3 text-indigo-600 mb-4">
+                    <i class="fas fa-dumbbell text-2xl"></i>
+                    <h2 class="m-0 border-0">Lecture 6: Strengthening</h2>
+                </div>
+
+                <div class="caveman-note">
+                    <strong>Goal:</strong> Stop dislocations from moving. If they can't move, metal is strong.
+                </div>
+
+                <h3>1. Solid Solution Strengthening (The "Dirt" Method)</h3>
+                <p>Add impurities. They distort the lattice.
+                <ul>
+                    <li>Big atoms compress neighbors; small atoms pull them.</li>
+                    <li>Stress fields trap dislocations.</li>
+                    <li><strong>Hume-Rothery Rules for Solubility:</strong>
+                        <ol>
+                            <li>Size difference < 15%.</li>
+                            <li>Same crystal structure.</li>
+                            <li>Similar electronegativity.</li>
+                            <li>Higher valency is better.</li>
+                        </ol>
+                    </li>
+                </ul>
+
+                <h3>2. Work Hardening (The "Traffic Jam")</h3>
+                <p>Deform the metal (Roll/Forge). This creates <strong>Dislocation Forests</strong>.</p>
+                <ul>
+                    <li>Dislocations tangle up and block each other.</li>
+                    <li><strong>Ludwik-Holloman Equation:</strong> &sigma; = K&epsilon;<sup>n</sup> (n is hardening
+                        exponent).</li>
+                </ul>
+
+                <h3>3. Grain Boundary Strengthening (The "Wall")</h3>
+                <p>Make grains smaller. GBs act as walls blocking dislocations.</p>
+                <div class="math-block">
+                    Hall-Petch: &sigma;<sub>y</sub> = &sigma;₀ + k * d<sup>-1/2</sup>
+                </div>
+                <div class="exam-tip">
+                    <strong><i class="fas fa-star"></i> GOLDEN RULE:</strong> This is the <em>only</em> mechanism that
+                    increases BOTH <strong>Strength</strong> and <strong>Toughness</strong>.
+                </div>
+
+                <h3>4. Strain Aging (The "Trap")</h3>
+                <p>If you stretch steel, stop, and wait (age): Carbon atoms diffuse to the dislocations and "pin" them
+                    (Cottrell Atmosphere).</p>
+                <ul>
+                    <li>Requires extra force to "snap" them free (Upper Yield Point).</li>
+                    <li>Causes <strong>Lüders Bands</strong> (ugly surface marks).</li>
+                    <li>If done while hot: <strong>Portevin-Le Chatelier (PLC)</strong> effect (Zig-zag stress curve).
+                    </li>
+                </ul>
+
+                <h3>5. Precipitation Hardening (The "Speed Bump")</h3>
+                <p>Create tiny particles of a second phase.</p>
+                <ul>
+                    <li><strong>Cutting:</strong> Dislocation slices through small particles.</li>
+                    <li><strong>Orowan Bowing:</strong> Dislocation bends around large particles (like a rubber band).
+                    </li>
+                </ul>
+            </section>
+
+            <div class="mt-12 p-6 bg-gray-100 rounded-lg text-center">
+                <h3 class="text-gray-700">End of Part 1 (Fundamentals)</h3>
+                <p>This covers the physics of the course. Next, you need to study Phase Diagrams (Fe-C) and Heat
+                    Treatments (TTT/CCT) to complete the syllabus.</p>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
