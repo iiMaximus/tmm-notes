@@ -9,52 +9,108 @@
     <link href="styles.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
-        /* Sidebar and custom styles moved to styles.css */
-        .sidebar {
-            height: 100vh;
-            position: fixed;
-            top: 0;
-            left: 0;
-            overflow-x: hidden;
-            overflow-y: auto;
-        }
-
-        .content {
-            margin-left: 16rem;
-        }
+        /* All styles moved to styles.css */
     </style>
 </head>
 
 <body>
 
+    <!-- Mobile Header -->
+    <div
+        class="md:hidden fixed top-0 left-0 w-full bg-indigo-600 text-white z-50 h-14 px-4 flex justify-between items-center shadow-md">
+        <span class="font-bold text-lg"><i class="fas fa-book-open mr-2"></i>TMM Notes</span>
+        <button id="menu-btn" class="focus:outline-none p-2 rounded hover:bg-white/10 transition-colors">
+            <i class="fas fa-bars text-xl"></i>
+        </button>
+    </div>
+
     <!-- Sidebar Navigation -->
-    <div class="sidebar w-64 bg-white shadow-lg z-10 hidden md:block">
+    <div id="sidebar" class="sidebar w-64 bg-white shadow-lg z-40 hidden md:block transition-transform duration-300">
         <div class="p-6 bg-indigo-600 text-white">
             <h1 class="text-xl font-bold">TMM Sprint</h1>
             <p class="text-sm opacity-75">Target: 30L</p>
         </div>
-        <nav class="mt-4">
-            <a href="index.html"
-                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
+        <nav class="mt-4 pb-20">
+            <a href="index.html" class="block py-2.5 px-4 hover:bg-gray-100 text-gray-700 font-medium"><i
                     class="fas fa-home w-6"></i> Home</a>
-            <a href="#l1"
-                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
-                    class="fas fa-recycle w-6"></i> L1: Life Cycle & Intro</a>
-            <a href="#l2"
-                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
-                    class="fas fa-atom w-6"></i> L2: Properties & Bonding</a>
-            <a href="#l3"
-                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
-                    class="fas fa-cubes w-6"></i> L3: Crystal Structures</a>
-            <a href="#l4"
-                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 1:
+                Fundamentals</div>
+            <a href="part1tmm.html#l1"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-recycle w-6"></i> L1: Life Cycle</a>
+            <a href="part1tmm.html#l2"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-atom w-6"></i> L2: Bonding</a>
+            <a href="part1tmm.html#l3"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-cubes w-6"></i> L3: Crystals</a>
+            <a href="part1tmm.html#l4"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 border-l-4 border-transparent hover:border-indigo-600"><i
                     class="fas fa-random w-6"></i> L4: Diffusion</a>
-            <a href="#l5"
-                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
-                    class="fas fa-exclamation-triangle w-6"></i> L5: Defects (0D-3D)</a>
-            <a href="#l6"
-                class="block py-2.5 px-4 hover:bg-indigo-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-indigo-600"><i
-                    class="fas fa-dumbbell w-6"></i> L6: Strengthening</a>
+            <a href="part1tmm.html#l5"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-exclamation-triangle w-6"></i> L5: Defects</a>
+            <a href="part1tmm.html#l6"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-dumbbell w-6"></i> L6: Strength</a>
+            <a href="part1tmm.html#testing"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 border-l-4 border-transparent hover:border-indigo-600"><i
+                    class="fas fa-vial w-6"></i> Testing</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 2:
+                Transformations</div>
+            <a href="part2tmm.html#mfg"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-600 border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-cogs w-6"></i> Manufacturing</a>
+            <a href="part2tmm.html#l7"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-600 border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-chart-area w-6"></i> L7: Phase Diag</a>
+            <a href="part2tmm.html#l8"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-600 border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-burn w-6"></i> L8: Fe-C Diag</a>
+            <a href="part2tmm.html#l9"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-600 border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-clock w-6"></i> L9: TTT & CCT</a>
+            <a href="part2tmm.html#l10"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-600 border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-fire-alt w-6"></i> L10: Heat Trt</a>
+            <a href="part2tmm.html#surf"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-600 border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-spray-can w-6"></i> Surface Tx</a>
+            <a href="part2tmm.html#powder"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-600 border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-cookie w-6"></i> Powder Met</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 3: Materials
+            </div>
+            <a href="part3tmm.html#l11"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-600 border-l-4 border-transparent hover:border-emerald-600"><i
+                    class="fas fa-hammer w-6"></i> L11: Steels</a>
+            <a href="part3tmm.html#l12"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-600 border-l-4 border-transparent hover:border-emerald-600"><i
+                    class="fas fa-shield-alt w-6"></i> L12: Stainless</a>
+            <a href="part3tmm.html#l13"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-600 border-l-4 border-transparent hover:border-emerald-600"><i
+                    class="fas fa-industry w-6"></i> L13: Cast Iron</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 4: Alloys &
+                Failure</div>
+            <a href="part4tmm.html#l14"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 border-l-4 border-transparent hover:border-blue-600"><i
+                    class="fas fa-plane w-6"></i> L14: Al & Mg</a>
+            <a href="part4tmm.html#l15"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 border-l-4 border-transparent hover:border-blue-600"><i
+                    class="fas fa-rocket w-6"></i> L15: Titanium</a>
+            <a href="part4tmm.html#l16"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 border-l-4 border-transparent hover:border-blue-600"><i
+                    class="fas fa-heart-broken w-6"></i> L16: Fail & Corr</a>
+            <a href="part4tmm.html#ndt"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 border-l-4 border-transparent hover:border-blue-600"><i
+                    class="fas fa-microscope w-6"></i> NDT</a>
+            <a href="part4tmm.html#strategy"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 border-l-4 border-transparent hover:border-blue-600"><i
+                    class="fas fa-graduation-cap w-6"></i> Strategy</a>
         </nav>
     </div>
 
@@ -213,7 +269,8 @@
                 <ul>
                     <li><strong>Vacancy Diffusion:</strong> Atom swaps with empty spot. Slow.</li>
                     <li><strong>Interstitial Diffusion:</strong> Small atoms (C, N) jump between big atoms.
-                        <strong>Fast</strong> (because holes are always available).</li>
+                        <strong>Fast</strong> (because holes are always available).
+                    </li>
                 </ul>
 
                 <h3>3. Paths of Least Resistance</h3>
@@ -330,6 +387,54 @@
                 </ul>
             </section>
 
+
+            <!-- MECHANICAL TESTING -->
+            <section id="testing" class="mb-16">
+                <div class="flex items-center gap-3 text-indigo-600 mb-4">
+                    <i class="fas fa-vial text-2xl"></i>
+                    <h2 class="m-0 border-0">Mechanical Testing</h2>
+                </div>
+
+                <div class="caveman-note">
+                    <strong>Caveman Explanation:</strong> <br>
+                    How do we know if it's strong? We break it.
+                </div>
+
+                <h3>1. Tensile Test (The "Pull" Test)</h3>
+                <p>Pull a bar until it snaps. The <strong>Stress-Strain Curve</strong> tells you everything.</p>
+                <ul class="list-disc ml-5 space-y-2">
+                    <li><strong>Elastic Region:</strong> Hooke's Law ($\sigma = E\epsilon$). Temporary stretch.</li>
+                    <li><strong>Yield Strength ($\sigma_y$):</strong> The moment it deforms permanently. <em>Use 0.2%
+                            offset method if no clear point.</em></li>
+                    <li><strong>UTS (Ultimate Tensile Strength):</strong> The highest point on the curve. Maximum load.
+                    </li>
+                    <li><strong>Ductility:</strong> How much it stretches before breaking (Elongation %).</li>
+                    <li><strong>Toughness:</strong> Area under the curve (Energy absorbed).</li>
+                </ul>
+
+                <h3 class="mt-6">2. Hardness Test (The "Dent" Test)</h3>
+                <p>Push a hard ball/cone into the surface. Measure the dent.</p>
+                <div class="grid md:grid-cols-2 gap-4 mt-2">
+                    <div class="bg-gray-50 p-3 rounded border border-gray-200">
+                        <strong>Brinell (HB):</strong> Uses a big Ball. Good for rough surfaces (Cast Iron).
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded border border-gray-200">
+                        <strong>Rockwell (HRC/HRB):</strong> Uses a Cone (C) or Ball (B). Fast & direct reading. HRC for
+                        Hard Steel.
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded border border-gray-200">
+                        <strong>Vickers (HV):</strong> Uses a Diamond Pyramid. Good for small areas/research.
+                    </div>
+                </div>
+
+                <h3 class="mt-6">3. Impact Test (Charpy)</h3>
+                <p>Hit a notched bar with a pendulum hammer. Measures <strong>Impact Energy</strong> (Toughness).</p>
+                <ul class="list-disc ml-5">
+                    <li><strong>DBTT (Ductile-to-Brittle Transition Temp):</strong> Below this temp, steel breaks like
+                        glass (Titanic effect). BCC metals have a DBTT. FCC do not.</li>
+                </ul>
+            </section>
+
             <div class="mt-12 p-6 bg-gray-100 rounded-lg text-center">
                 <h3 class="text-gray-700">End of Part 1 (Fundamentals)</h3>
                 <p>This covers the physics of the course. Next, you need to study Phase Diagrams (Fe-C) and Heat
@@ -338,6 +443,13 @@
 
         </div>
     </div>
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('menu-btn').addEventListener('click', function () {
+            const sidebar = document.getElementById('sidebar');
+            sidebar.classList.toggle('hidden');
+        });
+    </script>
 </body>
 
 </html>

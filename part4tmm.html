@@ -9,52 +9,111 @@
     <link href="styles.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
-        /* Sidebar and custom styles moved to styles.css */
-        .sidebar {
-            height: 100vh;
-            position: fixed;
-            top: 0;
-            left: 0;
-            overflow-x: hidden;
-            overflow-y: auto;
-        }
-
-        .content {
-            margin-left: 16rem;
-        }
+        /* All styles moved to styles.css */
     </style>
 </head>
 
 <body>
 
+    <!-- Mobile Header -->
+    <div
+        class="md:hidden fixed top-0 left-0 w-full bg-blue-600 text-white z-50 h-14 px-4 flex justify-between items-center shadow-md">
+        <span class="font-bold text-lg"><i class="fas fa-book-open mr-2"></i>TMM Part 4</span>
+        <button id="menu-btn" class="focus:outline-none p-2 rounded hover:bg-white/10 transition-colors">
+            <i class="fas fa-bars text-xl"></i>
+        </button>
+    </div>
+
     <!-- Sidebar Navigation -->
-    <div class="sidebar w-64 bg-white shadow-lg z-10 hidden md:block">
+    <div id="sidebar" class="sidebar w-64 bg-white shadow-lg z-40 hidden md:block transition-transform duration-300">
         <div class="p-6 bg-blue-600 text-white">
             <h1 class="text-xl font-bold">TMM Part 4</h1>
             <p class="text-sm opacity-75">Non-Ferrous & Failure</p>
         </div>
-        <nav class="mt-4">
-            <a href="index.html"
-                class="block py-2.5 px-4 hover:bg-blue-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-blue-600"><i
+        <nav class="mt-4 pb-20">
+            <a href="index.html" class="block py-2.5 px-4 hover:bg-gray-100 text-gray-700 font-medium"><i
                     class="fas fa-home w-6"></i> Home</a>
-            <a href="#l14"
-                class="block py-2.5 px-4 hover:bg-blue-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-blue-600"><i
-                    class="fas fa-plane w-6"></i> L14: Aluminum Alloys</a>
-            <a href="#l15"
-                class="block py-2.5 px-4 hover:bg-blue-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-blue-600"><i
-                    class="fas fa-rocket w-6"></i> L15: Titanium & Others</a>
-            <a href="#l16"
-                class="block py-2.5 px-4 hover:bg-blue-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-blue-600"><i
-                    class="fas fa-heart-broken w-6"></i> L16: Fatigue & Creep</a>
-            <a href="#strategy"
-                class="block py-2.5 px-4 hover:bg-blue-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-blue-600"><i
-                    class="fas fa-graduation-cap w-6"></i> Final Strategy</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 1:
+                Fundamentals</div>
+            <a href="part1tmm.html#l1"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-recycle w-6"></i> L1: Life Cycle</a>
+            <a href="part1tmm.html#l2"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-atom w-6"></i> L2: Bonding</a>
+            <a href="part1tmm.html#l3"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-cubes w-6"></i> L3: Crystals</a>
+            <a href="part1tmm.html#l4"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-random w-6"></i> L4: Diffusion</a>
+            <a href="part1tmm.html#l5"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-exclamation-triangle w-6"></i> L5: Defects</a>
+            <a href="part1tmm.html#l6"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-dumbbell w-6"></i> L6: Strength</a>
+            <a href="part1tmm.html#testing"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-vial w-6"></i> Testing</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 2:
+                Transformations</div>
+            <a href="part2tmm.html#mfg"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-cogs w-6"></i> Manufacturing</a>
+            <a href="part2tmm.html#l7"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-chart-area w-6"></i> L7: Phase Diag</a>
+            <a href="part2tmm.html#l8"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-burn w-6"></i> L8: Fe-C Diag</a>
+            <a href="part2tmm.html#l9"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-clock w-6"></i> L9: TTT & CCT</a>
+            <a href="part2tmm.html#l10"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-fire-alt w-6"></i> L10: Heat Trt</a>
+            <a href="part2tmm.html#surf"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-spray-can w-6"></i> Surface Tx</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 3: Materials
+            </div>
+            <a href="part3tmm.html#l11"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-700 font-medium border-l-4 border-transparent hover:border-emerald-600"><i
+                    class="fas fa-hammer w-6"></i> L11: Steels</a>
+            <a href="part3tmm.html#l12"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-700 font-medium border-l-4 border-transparent hover:border-emerald-600"><i
+                    class="fas fa-shield-alt w-6"></i> L12: Stainless</a>
+            <a href="part3tmm.html#l13"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-700 font-medium border-l-4 border-transparent hover:border-emerald-600"><i
+                    class="fas fa-industry w-6"></i> L13: Cast Iron</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 4: Alloys &
+                Failure</div>
+            <a href="part4tmm.html#l14"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-700 font-medium border-l-4 border-transparent hover:border-blue-600"><i
+                    class="fas fa-plane w-6"></i> L14: Al & Mg</a>
+            <a href="part4tmm.html#l15"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-700 font-medium border-l-4 border-transparent hover:border-blue-600"><i
+                    class="fas fa-rocket w-6"></i> L15: Titanium</a>
+            <a href="part4tmm.html#l16"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-700 font-medium border-l-4 border-transparent hover:border-blue-600"><i
+                    class="fas fa-heart-broken w-6"></i> L16: Fail & Corr</a>
+            <a href="part4tmm.html#ndt"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-700 font-medium border-l-4 border-transparent hover:border-blue-600"><i
+                    class="fas fa-microscope w-6"></i> NDT</a>
+            <a href="part4tmm.html#strategy"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-700 font-medium border-l-4 border-transparent hover:border-blue-600"><i
+                    class="fas fa-graduation-cap w-6"></i> Strategy</a>
         </nav>
     </div>
 
     <!-- Mobile Header -->
     <div class="md:hidden bg-blue-600 text-white p-4 sticky top-0 z-20">
-        <h1 class="text-lg font-bold">TMM Part 4: Light Alloys & Failure</h1>
+        <h1 class="text-lg font-bold">TMM Part 4: Light Alloys, Failure & Corrosion</h1>
     </div>
 
     <!-- Main Content -->
@@ -63,15 +122,15 @@
         <div class="max-w-4xl mx-auto bg-white p-8 rounded-xl shadow-sm">
 
             <div class="mb-10 border-b pb-6">
-                <h1 class="text-4xl font-extrabold text-gray-900 mb-2">Light Alloys & Failure</h1>
-                <p class="text-xl text-gray-500">Lectures 14-16: The "High Tech" Materials</p>
+                <h1 class="text-4xl font-extrabold text-gray-900 mb-2">Light Alloys, Failure & Corrosion</h1>
+                <p class="text-xl text-gray-500">Lectures 14-16: The "High Tech" & The "End of Life"</p>
             </div>
 
             <!-- LECTURE 14 -->
             <section id="l14" class="mb-16">
                 <div class="flex items-center gap-3 text-blue-600 mb-4">
                     <i class="fas fa-plane text-2xl"></i>
-                    <h2 class="m-0 border-0">Lecture 14: Aluminum Alloys</h2>
+                    <h2 class="m-0 border-0">Lecture 14: Aluminum & Magnesium Alloys</h2>
                 </div>
 
                 <p>Aluminum is FCC. It doesn't have a ductile-to-brittle transition (always ductile). It's light ($\rho
@@ -115,132 +174,209 @@
                         diffuse to form tiny precipitates (GP Zones &rarr; &theta;' &rarr; &theta;).</li>
                 </ol>
 
-                <div class="exam-tip">
-                    <strong><i class="fas fa-exclamation-triangle"></i> Warning: Over-aging</strong><br>
-                    If you age too long, the precipitates get too big. The dislocations can loop around them (Orowan
-                    bowing) instead of cutting them. The material gets <strong>WEAKER</strong>.
-                </div>
-            </section>
-
-            <!-- LECTURE 15 -->
-            <section id="l15" class="mb-16">
-                <div class="flex items-center gap-3 text-blue-600 mb-4">
-                    <i class="fas fa-rocket text-2xl"></i>
-                    <h2 class="m-0 border-0">Lecture 15: Titanium & Others</h2>
-                </div>
-
-                <h3>Titanium Alloys</h3>
-                <p>The "Rich Man's" Steel. High strength, Low density ($\rho = 4.5$ g/cm³), Biocompatible.</p>
-
-                <h4 class="font-bold text-gray-800 mt-4">The Allotropy</h4>
-                <ul class="list-disc ml-5">
-                    <li><strong>Alpha (&alpha;) Phase:</strong> HCP structure. Stable at room temp. Hard to deform.</li>
-                    <li><strong>Beta (&beta;) Phase:</strong> BCC structure. Stable at high temp. Ductile.</li>
-                </ul>
-
-                <h4 class="font-bold text-gray-800 mt-4">The Workhorse: Ti-6Al-4V</h4>
-                <p>Also known as "Grade 5". It is an <strong>&alpha;+&beta; Alloy</strong>.</p>
-                <ul class="list-disc ml-5">
-                    <li><strong>Al</strong> stabilizes &alpha; (Alpha stabilizer).</li>
-                    <li><strong>V</strong> stabilizes &beta; (Beta stabilizer).</li>
-                    <li>Used in: Jet engines, hip implants, medical screws.</li>
-                </ul>
-
-                <h3>Copper Alloys</h3>
-                <ul class="list-disc ml-5">
-                    <li><strong>Brass:</strong> Cu + Zn. Yellow. Musical instruments, cartridge cases.</li>
-                    <li><strong>Bronze:</strong> Cu + Sn. Red/Brown. Statues, bearings, ship propellers.</li>
-                </ul>
-            </section>
-
-            <!-- LECTURE 16 -->
-            <section id="l16" class="mb-16">
-                <div class="flex items-center gap-3 text-blue-600 mb-4">
-                    <i class="fas fa-heart-broken text-2xl"></i>
-                    <h2 class="m-0 border-0">Lecture 16: Failure (Fatigue & Creep)</h2>
-                </div>
-
-                <div class="caveman-note">
-                    <strong>Caveman Explanation:</strong> <br>
-                    <strong>Fatigue:</strong> Bending a paperclip back and forth. It breaks even if you don't pull
-                    hard.<br>
-                    <strong>Creep:</strong> Turbine blade spins hot. It slowly stretches like chewing gum until it hits
-                    the casing.
-                </div>
-
-                <h3>1. Fatigue (The Silent Killer)</h3>
-                <p>Failure under <strong>cyclic loading</strong> (stress < Yield Strength). Responsible for 90% of
-                        failures.</p>
-                        <ul>
-                            <li><strong>S-N Curve:</strong> Stress (S) vs Number of Cycles (N).</li>
-                            <li><strong>Endurance Limit:</strong> (Steels only) A stress level below which the material
-                                will NEVER fail, no matter how many cycles.</li>
-                            <li><strong>Improvement:</strong> Polish surface (remove cracks), Shot peening (compressive
-                                stress), Carburizing.</li>
-                        </ul>
-
-                        <h3>2. Creep (Time-Dependent Deformation)</h3>
-                        <p>Happens at High Temp ($T > 0.4 T_{melting}$).</p>
-                        <ul class="list-decimal ml-5">
-                            <li><strong>Stage I (Primary):</strong> Rate decreases (Work hardening).</li>
-                            <li><strong>Stage II (Secondary):</strong> Constant rate (Steady state). <em>Design limit is
-                                    here.</em></li>
-                            <li><strong>Stage III (Tertiary):</strong> Rate accelerates. Necking &rarr; Fracture.</li>
-                        </ul>
-
-                        <h3>3. Ductile vs. Brittle Fracture</h3>
-                        <ul>
-                            <li><strong>Ductile:</strong> Cup and Cone shape. Lots of plastic deformation. Warning
-                                before break.</li>
-                            <li><strong>Brittle:</strong> Flat surface (Cleavage). No warning. Catastrophic (like
-                                glass).</li>
-                            <li><strong>Impact Test (Charpy):</strong> Measures Energy absorbed. Shows the
-                                Ductile-to-Brittle Transition Temperature (DBTT). Titanic steel failed because water was
-                                below DBTT.</li>
-                        </ul>
-            </section>
-
-            <!-- FINAL STRATEGY -->
-            <section id="strategy" class="mb-16 p-6 bg-indigo-50 border border-indigo-200 rounded-lg">
-                <div class="flex items-center gap-3 text-indigo-800 mb-4">
-                    <i class="fas fa-graduation-cap text-3xl"></i>
-                    <h2 class="m-0 border-0 text-2xl">Final Exam Strategy (The "30" Plan)</h2>
-                </div>
-
-                <p>You have 3 parts to your knowledge base now. Here is how to use them on Monday:</p>
-
-                <ol class="list-decimal ml-6 space-y-3 font-medium text-gray-800">
-                    <li><strong>The "Detail" Question:</strong> If asked about a mechanism (e.g., "Explain
-                        Strengthening"), do NOT just list them. Write the formula (e.g., Hall-Petch) and draw the
-                        dislocation movement.</li>
-                    <li><strong>The "Graph" Question:</strong> Always draw the graph FIRST. (Fe-C diagram,
-                        Stress-Strain, or TTT). Label axes units.</li>
-                    <li><strong>The "Why" Question:</strong> Connect Structure to Property.
-                        <br><span class="text-sm font-normal text-gray-600">Ex: "Why is Ferrite soft?" -> "Because BCC
-                            has few slip systems but many cross-slip opportunities and low carbon solubility."</span>
-                    </li>
-                    <li><strong>Cast Iron Trick:</strong> If asked about Cast Iron, always mention <strong>Graphite
-                            morphology</strong> (Flakes vs Spheres). It determines everything.</li>
-                </ol>
-
-                <div class="mt-6 text-center font-bold text-indigo-700 text-lg">
-                    Good luck. Go get that Lode! 🏅
-                </div>
-
-                <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-                    <a href="part3tmm.html"
-                        class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-emerald-600 hover:bg-emerald-700 hover-card">
-                        <i class="fas fa-arrow-left mr-2"></i> Prev: Part 3
-                    </a>
-                    <a href="index.html"
-                        class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 hover-card">
-                        Back to Home <i class="fas fa-home ml-2"></i>
-                    </a>
-                </div>
-            </section>
-
+                <strong><i class="fas fa-exclamation-triangle"></i> Warning: Over-aging</strong><br>
+                If you age too long, the precipitates get too big. The dislocations can loop around them (Orowan
+                bowing) instead of cutting them. The material gets <strong>WEAKER</strong>.
         </div>
+
+        <h3 class="mt-8 pt-6 border-t">3. Magnesium Alloys</h3>
+        <p>The "Lightest" Structural Metal ($\rho = 1.7$ g/cm³). Even lighter than Al.</p>
+
+        <ul class="list-disc ml-5 mt-2">
+            <li><strong>Structure:</strong> HCP (Hexagonal). This means it is <strong>Brittle</strong> at room temp.
+                Hard to form.</li>
+            <li><strong>Designation:</strong> Letters = Elements, Numbers = %.
+                <ul class="ml-4 list-circle">
+                    <li><em>Example:</em> <strong>AZ91</strong> = Al (9%) + Zn (1%).</li>
+                </ul>
+            </li>
+            <li><strong>Flammability:</strong> Chips and dust can catch fire!</li>
+        </ul>
+        </section>
+
+        <!-- LECTURE 15 -->
+        <section id="l15" class="mb-16">
+            <div class="flex items-center gap-3 text-blue-600 mb-4">
+                <i class="fas fa-rocket text-2xl"></i>
+                <h2 class="m-0 border-0">Lecture 15: Titanium & Others</h2>
+            </div>
+
+            <h3>Titanium Alloys</h3>
+            <p>The "Rich Man's" Steel. High strength, Low density ($\rho = 4.5$ g/cm³), Biocompatible.</p>
+
+            <h4 class="font-bold text-gray-800 mt-4">The Allotropy</h4>
+            <ul class="list-disc ml-5">
+                <li><strong>Alpha (&alpha;) Phase:</strong> HCP structure. Stable at room temp. Hard to deform.</li>
+                <li><strong>Beta (&beta;) Phase:</strong> BCC structure. Stable at high temp. Ductile.</li>
+            </ul>
+
+            <h4 class="font-bold text-gray-800 mt-4">The Workhorse: Ti-6Al-4V</h4>
+            <p>Also known as "Grade 5". It is an <strong>&alpha;+&beta; Alloy</strong>.</p>
+            <ul class="list-disc ml-5">
+                <li><strong>Al</strong> stabilizes &alpha; (Alpha stabilizer).</li>
+                <li><strong>V</strong> stabilizes &beta; (Beta stabilizer).</li>
+                <li>Used in: Jet engines, hip implants, medical screws.</li>
+            </ul>
+
+            <h3>Copper Alloys</h3>
+            <ul class="list-disc ml-5">
+                <li><strong>Brass:</strong> Cu + Zn. Yellow. Musical instruments, cartridge cases.</li>
+                <li><strong>Bronze:</strong> Cu + Sn. Red/Brown. Statues, bearings, ship propellers.</li>
+            </ul>
+        </section>
+
+        <!-- LECTURE 16 -->
+        <section id="l16" class="mb-16">
+            <div class="flex items-center gap-3 text-blue-600 mb-4">
+                <i class="fas fa-heart-broken text-2xl"></i>
+                <h2 class="m-0 border-0">Lecture 16: Failure (Fatigue, Creep & Corrosion)</h2>
+            </div>
+
+            <div class="caveman-note">
+                <strong>Caveman Explanation:</strong> <br>
+                <strong>Fatigue:</strong> Bending a paperclip back and forth. It breaks even if you don't pull
+                hard.<br>
+                <strong>Creep:</strong> Turbine blade spins hot. It slowly stretches like chewing gum until it hits
+                the casing.
+            </div>
+
+            <h3>1. Fatigue (The Silent Killer)</h3>
+            <p>Failure under <strong>cyclic loading</strong> (stress < Yield Strength). Responsible for 90% of
+                    failures.</p>
+                    <ul>
+                        <li><strong>S-N Curve:</strong> Stress (S) vs Number of Cycles (N).</li>
+                        <li><strong>Endurance Limit:</strong> (Steels only) A stress level below which the material
+                            will NEVER fail, no matter how many cycles.</li>
+                        <li><strong>Improvement:</strong> Polish surface (remove cracks), Shot peening (compressive
+                            stress), Carburizing.</li>
+                    </ul>
+
+                    <h3>2. Creep (Time-Dependent Deformation)</h3>
+                    <p>Happens at High Temp ($T > 0.4 T_{melting}$).</p>
+                    <ul class="list-decimal ml-5">
+                        <li><strong>Stage I (Primary):</strong> Rate decreases (Work hardening).</li>
+                        <li><strong>Stage II (Secondary):</strong> Constant rate (Steady state). <em>Design limit is
+                                here.</em></li>
+                        <li><strong>Stage III (Tertiary):</strong> Rate accelerates. Necking &rarr; Fracture.</li>
+                        <li><strong>Grain Size Effect:</strong> Unlike at room temp, <strong>Large Grains</strong> (or
+                            Single Crystals) are better for Creep resistance (less sliding at boundaries).</li>
+                        <li><strong>Superalloys (Ni-based):</strong> The kings of high temp (Jet engines). They use
+                            precipitate hardening ($\gamma'$ phase) to stop dislocation movement even at 1000°C.</li>
+                    </ul>
+
+                    <h3 class="mt-8 pt-6 border-t">3. Ductile vs. Brittle Fracture</h3>
+                    <ul>
+                        <li><strong>Ductile:</strong> Cup and Cone shape. Lots of plastic deformation. Warning
+                            before break.</li>
+                        <li><strong>Brittle:</strong> Flat surface (Cleavage). No warning. Catastrophic (like
+                            glass).</li>
+                        <li><strong>Impact Test (Charpy):</strong> Measures Energy absorbed. Shows the
+                            Ductile-to-Brittle Transition Temperature (DBTT). Titanic steel failed because water was
+                            below DBTT.</li>
+                    </ul>
+
+                    <h3 class="mt-8 pt-6 border-t">4. Corrosion (The Chemical Attack)</h3>
+                    <p><strong>Anode:</strong> The metal that dissolves (Oxidation). <em>"The Victim"</em>.</p>
+                    <p><strong>Cathode:</strong> The metal that is protected (Reduction).</p>
+
+                    <div class="grid md:grid-cols-2 gap-4 mt-4">
+                        <div class="bg-yellow-50 p-4 rounded border-l-4 border-yellow-400">
+                            <h4 class="font-bold">Types of Corrosion</h4>
+                            <ul class="text-sm mt-1 list-disc ml-4">
+                                <li><strong>Uniform:</strong> Rust everywhere. Predictable.</li>
+                                <li><strong>Galvanic:</strong> Two metals touch. The "less noble" one dies.</li>
+                                <li><strong>Pitting:</strong> Tiny holes. Very dangerous/hidden.</li>
+                                <li><strong>Crevice:</strong> In gaps/threads where water stagnates.</li>
+                                <li><strong>Stress Corrosion Cracking (SCC):</strong> Stress + Environment. Sudden
+                                    failure.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-green-50 p-4 rounded border-l-4 border-green-400">
+                            <h4 class="font-bold">Protection</h4>
+                            <ul class="text-sm mt-1 list-disc ml-4">
+                                <li><strong>Coatings:</strong> Paint, Galvanizing (Zinc on Steel).</li>
+                                <li><strong>Sacrificial Anode:</strong> Connect a "trash" metal (Mg or Zn) to protect
+                                    the good structure.</li>
+                                <li><strong>Design:</strong> Avoid crevices and dissimilar metals.</li>
+                            </ul>
+                        </div>
+                    </div>
+        </section>
+
+        <!-- NONDESTRUCTIVE TESTING -->
+        <section id="ndt" class="mb-16">
+            <div class="flex items-center gap-3 text-purple-600 mb-4">
+                <i class="fas fa-microscope text-2xl"></i>
+                <h2 class="m-0 border-0">Nondestructive Testing (NDT)</h2>
+            </div>
+            <p>How do we check for these cracks without breaking the part? (Bonus Topic)</p>
+            <div class="grid md:grid-cols-3 gap-4 mt-4">
+                <div class="bg-purple-50 p-4 rounded border border-purple-200">
+                    <h4 class="font-bold text-purple-800"><i class="fas fa-eye"></i> Visual/Dye</h4>
+                    <p class="text-sm">Look for surface cracks. <strong>Dye Penetrant:</strong> Purple ink seeps into
+                        cracks, then developer sucks it out to show the line.</p>
+                </div>
+                <div class="bg-purple-50 p-4 rounded border border-purple-200">
+                    <h4 class="font-bold text-purple-800"><i class="fas fa-rss"></i> Ultrasonic (UT)</h4>
+                    <p class="text-sm">Send sound waves. If they bounce back early, there's a hidden crack inside
+                        (Internal defects).</p>
+                </div>
+                <div class="bg-purple-50 p-4 rounded border border-purple-200">
+                    <h4 class="font-bold text-purple-800"><i class="fas fa-magnet"></i> Magnetic</h4>
+                    <p class="text-sm">Magnetize the part. Dust iron powder. Powder sticks to cracks (ferromagnetic
+                        materials only).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL STRATEGY -->
+        <section id="strategy" class="mb-16 p-6 bg-indigo-50 border border-indigo-200 rounded-lg">
+            <div class="flex items-center gap-3 text-indigo-800 mb-4">
+                <i class="fas fa-graduation-cap text-3xl"></i>
+                <h2 class="m-0 border-0 text-2xl">Final Exam Strategy (The "30" Plan)</h2>
+            </div>
+
+            <p>You have 3 parts to your knowledge base now. Here is how to use them on Monday:</p>
+
+            <ol class="list-decimal ml-6 space-y-3 font-medium text-gray-800">
+                <li><strong>The "Detail" Question:</strong> If asked about a mechanism (e.g., "Explain
+                    Strengthening"), do NOT just list them. Write the formula (e.g., Hall-Petch) and draw the
+                    dislocation movement.</li>
+                <li><strong>The "Graph" Question:</strong> Always draw the graph FIRST. (Fe-C diagram,
+                    Stress-Strain, or TTT). Label axes units.</li>
+                <li><strong>The "Why" Question:</strong> Connect Structure to Property.
+                    <br><span class="text-sm font-normal text-gray-600">Ex: "Why is Ferrite soft?" -> "Because BCC
+                        has few slip systems but many cross-slip opportunities and low carbon solubility."</span>
+                </li>
+                <li><strong>Cast Iron Trick:</strong> If asked about Cast Iron, always mention <strong>Graphite
+                        morphology</strong> (Flakes vs Spheres). It determines everything.</li>
+            </ol>
+
+            <div class="mt-6 text-center font-bold text-indigo-700 text-lg">
+                Good luck. Go get that Lode! 🏅
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="part3tmm.html"
+                    class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-emerald-600 hover:bg-emerald-700 hover-card">
+                    <i class="fas fa-arrow-left mr-2"></i> Prev: Part 3
+                </a>
+                <a href="index.html"
+                    class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 hover-card">
+                    Back to Home <i class="fas fa-home ml-2"></i>
+                </a>
+            </div>
+        </section>
+
     </div>
+    </div>
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('menu-btn').addEventListener('click', function () {
+            const sidebar = document.getElementById('sidebar');
+            sidebar.classList.toggle('hidden');
+        });
+    </script>
 </body>
 
 </html>

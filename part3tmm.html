@@ -9,43 +9,111 @@
     <link href="styles.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
-        /* Sidebar and custom styles moved to styles.css */
-        .sidebar {
-            height: 100vh;
-            position: fixed;
-            top: 0;
-            left: 0;
-            overflow-x: hidden;
-            overflow-y: auto;
-        }
-
-        .content {
-            margin-left: 16rem;
-        }
+        /* All styles moved to styles.css */
     </style>
 </head>
 
 <body>
 
+    <!-- Mobile Header -->
+    <div
+        class="md:hidden fixed top-0 left-0 w-full bg-emerald-600 text-white z-50 h-14 px-4 flex justify-between items-center shadow-md">
+        <span class="font-bold text-lg"><i class="fas fa-book-open mr-2"></i>TMM Part 3</span>
+        <button id="menu-btn" class="focus:outline-none p-2 rounded hover:bg-white/10 transition-colors">
+            <i class="fas fa-bars text-xl"></i>
+        </button>
+    </div>
+
     <!-- Sidebar Navigation -->
-    <div class="sidebar w-64 bg-white shadow-lg z-10 hidden md:block">
+    <div id="sidebar" class="sidebar w-64 bg-white shadow-lg z-40 hidden md:block transition-transform duration-300">
         <div class="p-6 bg-emerald-600 text-white">
             <h1 class="text-xl font-bold">TMM Part 3</h1>
             <p class="text-sm opacity-75">Material Classes</p>
         </div>
-        <nav class="mt-4">
-            <a href="index.html"
-                class="block py-2.5 px-4 hover:bg-emerald-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-emerald-600"><i
+        <nav class="mt-4 pb-20">
+            <a href="index.html" class="block py-2.5 px-4 hover:bg-gray-100 text-gray-700 font-medium"><i
                     class="fas fa-home w-6"></i> Home</a>
-            <a href="#l11"
-                class="block py-2.5 px-4 hover:bg-emerald-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-emerald-600"><i
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 1:
+                Fundamentals</div>
+            <a href="part1tmm.html#l1"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-recycle w-6"></i> L1: Life Cycle</a>
+            <a href="part1tmm.html#l2"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-atom w-6"></i> L2: Bonding</a>
+            <a href="part1tmm.html#l3"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-cubes w-6"></i> L3: Crystals</a>
+            <a href="part1tmm.html#l4"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-random w-6"></i> L4: Diffusion</a>
+            <a href="part1tmm.html#l5"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-exclamation-triangle w-6"></i> L5: Defects</a>
+            <a href="part1tmm.html#l6"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-dumbbell w-6"></i> L6: Strength</a>
+            <a href="part1tmm.html#testing"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-vial w-6"></i> Testing</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 2:
+                Transformations</div>
+            <a href="part2tmm.html#mfg"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 rounded transition-colors"><i
+                    class="fas fa-cogs w-6"></i> Manufacturing</a>
+            <a href="part2tmm.html#l7"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 rounded transition-colors"><i
+                    class="fas fa-chart-area w-6"></i> L7: Phase Diag</a>
+            <a href="part2tmm.html#l8"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 rounded transition-colors"><i
+                    class="fas fa-burn w-6"></i> L8: Fe-C Diag</a>
+            <a href="part2tmm.html#l9"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 rounded transition-colors"><i
+                    class="fas fa-clock w-6"></i> L9: TTT & CCT</a>
+            <a href="part2tmm.html#l10"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 rounded transition-colors"><i
+                    class="fas fa-fire-alt w-6"></i> L10: Heat Trt</a>
+            <a href="part2tmm.html#surf"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 rounded transition-colors"><i
+                    class="fas fa-spray-can w-6"></i> Surface Tx</a>
+            <a href="part2tmm.html#powder"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 rounded transition-colors"><i
+                    class="fas fa-cookie w-6"></i> Powder Met</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 3: Materials
+            </div>
+            <a href="part3tmm.html#l11"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-700 font-medium border-l-4 border-transparent hover:border-emerald-600"><i
                     class="fas fa-hammer w-6"></i> L11: Steels</a>
-            <a href="#l12"
-                class="block py-2.5 px-4 hover:bg-emerald-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-emerald-600"><i
-                    class="fas fa-shield-alt w-6"></i> L12: Stainless Steels</a>
-            <a href="#l13"
-                class="block py-2.5 px-4 hover:bg-emerald-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-emerald-600"><i
-                    class="fas fa-industry w-6"></i> L13: Cast Irons</a>
+            <a href="part3tmm.html#l12"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-700 font-medium border-l-4 border-transparent hover:border-emerald-600"><i
+                    class="fas fa-shield-alt w-6"></i> L12: Stainless</a>
+            <a href="part3tmm.html#l13"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-700 font-medium border-l-4 border-transparent hover:border-emerald-600"><i
+                    class="fas fa-industry w-6"></i> L13: Cast Iron</a>
+            <a href="part3tmm.html#weld"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-700 font-medium border-l-4 border-transparent hover:border-emerald-600"><i
+                    class="fas fa-burn w-6"></i> Weldability</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 4: Alloys &
+                Failure</div>
+            <a href="part4tmm.html#l14"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 rounded transition-colors"><i
+                    class="fas fa-plane w-6"></i> L14: Al & Mg</a>
+            <a href="part4tmm.html#l15"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 rounded transition-colors"><i
+                    class="fas fa-rocket w-6"></i> L15: Titanium</a>
+            <a href="part4tmm.html#l16"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 rounded transition-colors"><i
+                    class="fas fa-heart-broken w-6"></i> L16: Fail & Corr</a>
+            <a href="part4tmm.html#ndt"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 rounded transition-colors"><i
+                    class="fas fa-microscope w-6"></i> NDT</a>
+            <a href="part4tmm.html#strategy"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 rounded transition-colors"><i
+                    class="fas fa-graduation-cap w-6"></i> Strategy</a>
         </nav>
     </div>
 
@@ -216,6 +284,46 @@
                 </div>
             </section>
 
+            <!-- WELDABILITY -->
+            <section id="weld" class="mb-16">
+                <div class="flex items-center gap-3 text-emerald-600 mb-4">
+                    <i class="fas fa-burn text-2xl"></i>
+                    <h2 class="m-0 border-0">Weldability of Steels</h2>
+                </div>
+
+                <p>Welding melts the metal. This creates a mini "heat treatment" that can ruin the steel.</p>
+
+                <h3>1. The Heat Affected Zone (HAZ)</h3>
+                <p>The area <em>next to</em> the weld that got hot but didn't melt.</p>
+                <ul class="list-disc ml-5">
+                    <li><strong>Problem:</strong> It cools fast &rarr; Martensite forms &rarr; <strong>Brittle
+                            Cracking</strong>.</li>
+                    <li><strong>Solution:</strong> Pre-heating (slows down cooling) or Post-Weld Heat Treatment (PWHT).
+                    </li>
+                </ul>
+
+                <h3>2. Carbon Equivalent (CE)</h3>
+                <p>Formula to guess if a steel will crack during welding.</p>
+                <div class="math-block">
+                    CE = %C + %Mn/6 + (%Cr+%Mo+%V)/5 + (%Ni+%Cu)/15
+                </div>
+                <ul class="mt-2 text-sm">
+                    <li><strong>CE < 0.4%:</strong> Good Weldability.</li>
+                    <li><strong>CE > 0.4%:</strong> Pre-heating required (Risk of cracking).</li>
+                </ul>
+
+                <h3>3. Sensitisation (Stainless Steel Decay)</h3>
+                <p>If you heat Austenitic Stainless Steel (304) to ~700°C (during welding):</p>
+                <ol class="list-decimal ml-5">
+                    <li><strong>Chromium Carbides</strong> form at grain boundaries.</li>
+                    <li>This sucks Chromium <em>out</em> of the surrounding area.</li>
+                    <li><strong>Result:</strong> %Cr drops below 10.5% &rarr; <strong>Intergranular Corrosion</strong>
+                        (Rusts from inside).</li>
+                    <li><strong>Fix:</strong> Use Low Carbon grades (304<strong>L</strong>) or adding Ti/Nb (Stabilized
+                        grades).</li>
+                </ol>
+            </section>
+
             <div class="mt-12 p-6 bg-emerald-50 rounded-lg text-center border border-emerald-200">
                 <h3 class="text-emerald-800">End of Sprint</h3>
                 <p>You now have the complete set: Physics (Part 1), Transformations (Part 2), and Materials (Part 3).
@@ -234,6 +342,13 @@
 
         </div>
     </div>
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('menu-btn').addEventListener('click', function () {
+            const sidebar = document.getElementById('sidebar');
+            sidebar.classList.toggle('hidden');
+        });
+    </script>
 </body>
 
 </html>

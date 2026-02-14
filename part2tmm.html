@@ -9,46 +9,105 @@
     <link href="styles.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
-        /* Sidebar and custom styles moved to styles.css */
-        .sidebar {
-            height: 100vh;
-            position: fixed;
-            top: 0;
-            left: 0;
-            overflow-x: hidden;
-            overflow-y: auto;
-        }
-
-        .content {
-            margin-left: 16rem;
-        }
+        /* All styles moved to styles.css */
     </style>
 </head>
 
 <body>
 
+    <!-- Mobile Header -->
+    <div
+        class="md:hidden fixed top-0 left-0 w-full bg-red-600 text-white z-50 h-14 px-4 flex justify-between items-center shadow-md">
+        <span class="font-bold text-lg"><i class="fas fa-book-open mr-2"></i>TMM Part 2</span>
+        <button id="menu-btn" class="focus:outline-none p-2 rounded hover:bg-white/10 transition-colors">
+            <i class="fas fa-bars text-xl"></i>
+        </button>
+    </div>
+
     <!-- Sidebar Navigation -->
-    <div class="sidebar w-64 bg-white shadow-lg z-10 hidden md:block">
+    <div id="sidebar" class="sidebar w-64 bg-white shadow-lg z-40 hidden md:block transition-transform duration-300">
         <div class="p-6 bg-red-600 text-white">
             <h1 class="text-xl font-bold">TMM Part 2</h1>
             <p class="text-sm opacity-75">Transformations</p>
         </div>
-        <nav class="mt-4">
-            <a href="index.html"
-                class="block py-2.5 px-4 hover:bg-red-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+        <nav class="mt-4 pb-20">
+            <a href="index.html" class="block py-2.5 px-4 hover:bg-gray-100 text-gray-700 font-medium"><i
                     class="fas fa-home w-6"></i> Home</a>
-            <a href="#l7"
-                class="block py-2.5 px-4 hover:bg-red-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
-                    class="fas fa-chart-area w-6"></i> L7: Phase Diagrams</a>
-            <a href="#l8"
-                class="block py-2.5 px-4 hover:bg-red-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
-                    class="fas fa-burn w-6"></i> L8: Fe-C Diagram</a>
-            <a href="#l9"
-                class="block py-2.5 px-4 hover:bg-red-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 1:
+                Fundamentals</div>
+            <a href="part1tmm.html#l1"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-recycle w-6"></i> L1: Life Cycle</a>
+            <a href="part1tmm.html#l2"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-atom w-6"></i> L2: Bonding</a>
+            <a href="part1tmm.html#l3"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-cubes w-6"></i> L3: Crystals</a>
+            <a href="part1tmm.html#l4"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-random w-6"></i> L4: Diffusion</a>
+            <a href="part1tmm.html#l5"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-exclamation-triangle w-6"></i> L5: Defects</a>
+            <a href="part1tmm.html#l6"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-dumbbell w-6"></i> L6: Strength</a>
+            <a href="part1tmm.html#testing"
+                class="block py-2 px-4 text-sm hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 rounded transition-colors"><i
+                    class="fas fa-vial w-6"></i> Testing</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 2:
+                Transformations</div>
+            <a href="part2tmm.html#mfg"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-cogs w-6"></i> Manufacturing</a>
+            <a href="part2tmm.html#l7"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-chart-area w-6"></i> L7: Phase Diag</a>
+            <a href="part2tmm.html#l8"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-burn w-6"></i> L8: Fe-C Diag</a>
+            <a href="part2tmm.html#l9"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
                     class="fas fa-clock w-6"></i> L9: TTT & CCT</a>
-            <a href="#l10"
-                class="block py-2.5 px-4 hover:bg-red-50 text-gray-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
-                    class="fas fa-fire-alt w-6"></i> L10: Heat Treatments</a>
+            <a href="part2tmm.html#l10"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-fire-alt w-6"></i> L10: Heat Trt</a>
+            <a href="part2tmm.html#surf"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-spray-can w-6"></i> Surface Tx</a>
+            <a href="part2tmm.html#powder"
+                class="block py-2 px-4 text-sm hover:bg-red-50 text-gray-600 hover:text-red-700 font-medium border-l-4 border-transparent hover:border-red-600"><i
+                    class="fas fa-cookie w-6"></i> Powder Met</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 3: Materials
+            </div>
+            <a href="part3tmm.html#l11"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-600 rounded transition-colors"><i
+                    class="fas fa-hammer w-6"></i> L11: Steels</a>
+            <a href="part3tmm.html#l12"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-600 rounded transition-colors"><i
+                    class="fas fa-shield-alt w-6"></i> L12: Stainless</a>
+            <a href="part3tmm.html#l13"
+                class="block py-2 px-4 text-sm hover:bg-emerald-50 text-gray-600 hover:text-emerald-600 rounded transition-colors"><i
+                    class="fas fa-industry w-6"></i> L13: Cast Iron</a>
+
+            <div class="mt-4 mb-2 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider">Part 4: Alloys &
+                Failure</div>
+            <a href="part4tmm.html#l14"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 rounded transition-colors"><i
+                    class="fas fa-plane w-6"></i> L14: Al & Mg</a>
+            <a href="part4tmm.html#l15"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 rounded transition-colors"><i
+                    class="fas fa-rocket w-6"></i> L15: Titanium</a>
+            <a href="part4tmm.html#l16"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 rounded transition-colors"><i
+                    class="fas fa-heart-broken w-6"></i> L16: Fail & Corr</a>
+            <a href="part4tmm.html#strategy"
+                class="block py-2 px-4 text-sm hover:bg-blue-50 text-gray-600 hover:text-blue-600 rounded transition-colors"><i
+                    class="fas fa-graduation-cap w-6"></i> Strategy</a>
         </nav>
     </div>
 
@@ -66,6 +125,41 @@
                 <h1 class="text-4xl font-extrabold text-gray-900 mb-2">Phase Transformations</h1>
                 <p class="text-xl text-gray-500">Lectures 7-10: The "Holy Grail" of Metallurgy</p>
             </div>
+
+            <!-- MANUFACTURING PROCESSES -->
+            <section id="mfg" class="mb-16">
+                <div class="flex items-center gap-3 text-red-600 mb-4">
+                    <i class="fas fa-cogs text-2xl"></i>
+                    <h2 class="m-0 border-0">Manufacturing Processes (L8 Pre-cursor)</h2>
+                </div>
+
+                <div class="caveman-note">
+                    <strong>Caveman Explanation:</strong> <br>
+                    Making metal into shapes.<br>
+                    <strong>Rolling:</strong> Like rolling dough.<br>
+                    <strong>Forging:</strong> Hitting it with a hammer.<br>
+                    <strong>Extrusion:</strong> Squeezing toothpaste.<br>
+                    <strong>Drawing:</strong> Pulling a wire through a small hole.
+                </div>
+
+                <h3>1. Hot vs. Cold Working</h3>
+                <ul class="space-y-2">
+                    <li><strong>Hot Working (Above Recrystallization Temp):</strong> Easy to shape, low force. Infinite
+                        ductility. BUT poor surface finish (oxide scale).</li>
+                    <li><strong>Cold Working (Below Recrystallization Temp):</strong> Hard to shape, high force. Work
+                        Hardens (gets stronger). Good surface finish.</li>
+                </ul>
+
+                <h3>2. Sheet Metal Forming</h3>
+                <p>Bending and stretching sheets. Key concepts:</p>
+                <ul class="list-disc ml-5">
+                    <li><strong>Springback:</strong> Elastic recovery after bending. The metal wants to go back to its
+                        original shape. You must "over-bend" to fix this.</li>
+                    <li><strong>Anisotropy ($R$):</strong> Properties adhere to direction (Rolling direction). High
+                        $R$-value = Good resistance to thinning (Good for Deep Drawing).</li>
+                    <li><strong>Earing:</strong> Wavy edges on cups due to Planar Anisotropy ($\Delta R \neq 0$).</li>
+                </ul>
+            </section>
 
             <!-- LECTURE 7 -->
             <section id="l7" class="mb-16">
@@ -227,6 +321,77 @@
                 </div>
             </section>
 
+            <!-- SURFACE TREATMENTS -->
+            <section id="surf" class="mb-16">
+                <div class="flex items-center gap-3 text-red-600 mb-4">
+                    <i class="fas fa-spray-can text-2xl"></i>
+                    <h2 class="m-0 border-0">Lecture 13: Surface Treatments</h2>
+                </div>
+
+                <p>Make the <strong>Surface Hard</strong> (wear resistance) and the <strong>Core Tough</strong> (impact
+                    resistance).</p>
+
+                <div class="grid md:grid-cols-2 gap-6 mt-4">
+                    <div class="bg-gray-50 p-4 rounded border-l-4 border-gray-600">
+                        <h4 class="font-bold text-gray-800">Chemical Methods (Add Atoms)</h4>
+                        <ul class="mt-2 text-sm space-y-2">
+                            <li><strong>Carburizing:</strong> Add Carbon + Quench. Thick case (mm). Good for gears.</li>
+                            <li><strong>Nitriding:</strong> Add Nitrogen. Hardest surface. No Quench needed (Low
+                                distortion). Thin case.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-red-50 p-4 rounded border-l-4 border-red-400">
+                        <h4 class="font-bold text-red-900">Thermal Methods (Heat Only)</h4>
+                        <ul class="mt-2 text-sm space-y-2">
+                            <li><strong>Induction Hardening:</strong> Use coil to heat surface + Quench. Fast. Good for
+                                shafts.</li>
+                            <li><strong>Flame Hardening:</strong> Use fire. Crude but effective for big parts.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="exam-tip mt-4">
+                    <strong><i class="fas fa-lightbulb"></i> Compressive Stress is Good!</strong><br>
+                    All these methods create <strong>Compressive Residual Stress</strong> on the surface. This closes
+                    cracks and stops Fatigue!
+                </div>
+            </section>
+
+            </section>
+
+            <!-- POWDER METALLURGY -->
+            <section id="powder" class="mb-16">
+                <div class="flex items-center gap-3 text-red-600 mb-4">
+                    <i class="fas fa-cookie text-2xl"></i> <!-- Cookie icon for compacting/baking -->
+                    <h2 class="m-0 border-0">Powder Metallurgy (PM)</h2>
+                </div>
+
+                <div class="caveman-note">
+                    <strong>Caveman Explanation:</strong> <br>
+                    Make metal dust. Squish it into a mold. Bake it until it gets hard (Sintering).
+                </div>
+
+                <p>Used for making small, complex parts (gears) without machining, or for metals with super high melting
+                    points (Tungsten).</p>
+
+                <h3 class="mt-4">The Process</h3>
+                <ol class="list-decimal ml-5 space-y-2">
+                    <li><strong>Atomization:</strong> Melt metal and blast it into tiny powder droplets.</li>
+                    <li><strong>Compaction (Pressing):</strong> Press the powder into a die ("Green density"). It holds
+                        shape but is weak.</li>
+                    <li><strong>Sintering (Baking):</strong> Heat below melting point. Atoms diffuse across boundaries
+                        and bond the particles together.</li>
+                </ol>
+
+                <h3 class="mt-4">Pros & Cons</h3>
+                <ul class="list-disc ml-5">
+                    <li><strong>Pros:</strong> Near-net shape (no waste), can mix different metals/ceramics, porous
+                        parts (oil-impregnated bearings).</li>
+                    <li><strong>Cons:</strong> High cost of powder/dies, size limitation, lower ductility than forged
+                        parts.</li>
+                </ul>
+            </section>
+
             <div class="mt-12 p-6 bg-red-50 rounded-lg text-center border border-red-200">
                 <h3 class="text-red-800">End of Part 2</h3>
                 <p>You now have the tools to answer the "Crazy" questions about microstructures and heat treatments.</p>
@@ -244,6 +409,13 @@
 
         </div>
     </div>
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('menu-btn').addEventListener('click', function () {
+            const sidebar = document.getElementById('sidebar');
+            sidebar.classList.toggle('hidden');
+        });
+    </script>
 </body>
 
 </html>
